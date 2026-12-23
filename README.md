@@ -26,7 +26,7 @@ Desarrollador Full Stack | Apasionado por crear aplicaciones web modernas
 ### Backend
 
 <p>
-  <img src="https://skillicons.dev/icons?i=nodejs,nestjs" />
+  <img src="https://skillicons.dev/icons?i=nodejs,nestjs,python,fastapi" />
 </p>
 
 ### Bases de datos
@@ -38,12 +38,23 @@ Desarrollador Full Stack | Apasionado por crear aplicaciones web modernas
 ### Herramientas
 
 <p>
-  <img src="https://skillicons.dev/icons?i=git,github,docker" />
+  <img src="https://skillicons.dev/icons?i=git,github,docker,vercel" />
 </p>
 
 ---
 
 ## 🚀 Proyectos destacados
+
+### 🏋️ Spotter
+Entrenador de gimnasio con IA: registrás lo que entrenás y, al cerrar la semana, la IA analiza tu progreso y te propone la siguiente. Vos decidís si la aceptás.
+
+- 🤖 La IA elige ejercicios de un catálogo propio (RAG con embeddings y pgvector) y el código valida cada rutina antes de mostrarla.
+- 🔐 Registro con correo verificado, sesión con JWT en cookie `httpOnly` y contraseñas con argon2.
+- ✅ 742 tests con pytest en el backend.
+- 📱 Desplegada en Vercel y Neon, y se instala en el teléfono como una app.
+- 🛠️ **Tecnologías:** Next.js, TypeScript, FastAPI, PostgreSQL + pgvector, Cloudflare Workers AI y Docker.
+
+🔗 [Probar la app](https://spotter-vert.vercel.app) · [Ver la demo (3 min)](https://youtu.be/lNjnzj29kY4) · [Ver el código](https://github.com/Chogarn/Spotter)
 
 ### 💼 InterviewKit
 - Una aplicación enfocada en la preparación de entrevistas técnicas.
