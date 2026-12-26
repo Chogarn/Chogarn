@@ -56,6 +56,15 @@ Entrenador de gimnasio con IA: registrás lo que entrenás y, al cerrar la seman
 
 🔗 [Probar la app](https://spotter-vert.vercel.app) · [Ver la demo (3 min)](https://youtu.be/lNjnzj29kY4) · [Ver el código](https://github.com/Chogarn/Spotter)
 
+### 💰 Gestor de gastos
+Proyecto personal de estudio: una aplicación web para registrar gastos e ingresos y ver, mes a mes, en qué se va el dinero. La demo se prueba sin registrarse.
+
+- 🔐 Correo verificado, límite de intentos de acceso y base de datos con permisos mínimos.
+- ✅ Más de 400 tests con pytest en el backend.
+- 🛠️ **Tecnologías:** Next.js, TypeScript, Flask, PostgreSQL y Docker.
+
+🔗 [Probar la app](https://gestor-gastos-pi.vercel.app) · [Ver el código](https://github.com/Chogarn/gestor-gastos)
+
 ### 💼 InterviewKit
 - Una aplicación enfocada en la preparación de entrevistas técnicas.
 
