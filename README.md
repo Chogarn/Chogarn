@@ -26,7 +26,7 @@ Desarrollador Full Stack | Apasionado por crear aplicaciones web modernas
 ### Backend
 
 <p>
-  <img src="https://skillicons.dev/icons?i=nodejs,nestjs,python,fastapi" />
+  <img src="https://skillicons.dev/icons?i=nodejs,nestjs,python,flask,fastapi" />
 </p>
 
 ### Bases de datos
@@ -67,6 +67,8 @@ Proyecto personal de estudio: una aplicación web para registrar gastos e ingres
 
 ### 💼 InterviewKit
 - Una aplicación enfocada en la preparación de entrevistas técnicas.
+
+🔗 [Probar la app](https://interviewkit.dev/) · [Ver el código](https://github.com/albertsp/interviewkit)
 
 ---
 
