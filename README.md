@@ -38,7 +38,7 @@ Desarrollador Full Stack | Apasionado por crear aplicaciones web modernas
 ### Herramientas
 
 <p>
-  <img src="https://skillicons.dev/icons?i=git,github,docker,vercel" />
+  <img src="https://skillicons.dev/icons?i=git,github,githubactions,docker,vercel,jest" />
 </p>
 
 ---
@@ -50,7 +50,7 @@ Entrenador de gimnasio con IA: registrás lo que entrenás y, al cerrar la seman
 
 - 🤖 La IA elige ejercicios de un catálogo propio (RAG con embeddings y pgvector) y el código valida cada rutina antes de mostrarla.
 - 🔐 Registro con correo verificado, sesión con JWT en cookie `httpOnly` y contraseñas con argon2.
-- ✅ 742 tests con pytest en el backend.
+- ✅ Más de 700 tests con pytest en el backend.
 - 📱 Desplegada en Vercel y Neon, y se instala en el teléfono como una app.
 - 🛠️ **Tecnologías:** Next.js, TypeScript, FastAPI, PostgreSQL + pgvector, Cloudflare Workers AI y Docker.
 
@@ -68,7 +68,7 @@ App para Android que identifica plantas con una foto y te da una ficha con cuida
 🔗 [Descargar la app](https://plant-identifier-two-gules.vercel.app) · [Ver el código](https://github.com/Chogarn/PlantIdentifier)
 
 ### 💰 Gestor de gastos
-Proyecto personal de estudio: una aplicación web para registrar gastos e ingresos y ver, mes a mes, en qué se va el dinero. La demo se prueba sin registrarse.
+Aplicación web para registrar gastos e ingresos y ver, mes a mes, en qué se va el dinero. La demo se prueba sin registrarse.
 
 - 🔐 Correo verificado, límite de intentos de acceso y base de datos con permisos mínimos.
 - ✅ Más de 400 tests con pytest en el backend.
