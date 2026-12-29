@@ -8,10 +8,10 @@ Desarrollador Full Stack | Apasionado por crear aplicaciones web modernas
 
 ## 👨‍💻 Sobre mí
 
-- 🌱 Actualmente estoy aprendiendo **TypeScript, ReactNative, Next.js, NestJS**.
-- 🚀 Me gusta desarrollar proyectos reales para mejorar mis habilidades como desarrollador Full Stack.
-- 📚 Siempre estoy aprendiendo nuevas tecnologías y buenas prácticas de desarrollo.
-- 💡 Me interesa crear aplicaciones útiles, escalables y con código limpio.
+- 🚀 Tengo tres aplicaciones propias publicadas: **Spotter**, **Plant Identifier** y **Gestor de gastos**.
+- 🛠️ Trabajo con **TypeScript, React, Next.js, React Native, NestJS, Python y PostgreSQL**.
+- 🤖 Me interesa usar la IA con control: el código valida lo que propone antes de mostrarlo.
+- 📍 Vivo en Málaga, España.
 
 ---
 
@@ -77,7 +77,10 @@ Proyecto personal de estudio: una aplicación web para registrar gastos e ingres
 🔗 [Probar la app](https://gestor-gastos-pi.vercel.app) · [Ver el código](https://github.com/Chogarn/gestor-gastos)
 
 ### 💼 InterviewKit
-- Una aplicación enfocada en la preparación de entrevistas técnicas.
+Aplicación para practicar entrevistas técnicas con IA. Es un proyecto liderado por [albertsp](https://github.com/albertsp), en el que colaboré.
+
+- 🧩 Hice el panel de tarjetas de estudio, la página de perfil y la primera versión de la portada.
+- 🛠️ **Tecnologías:** Next.js, Flask y PostgreSQL.
 
 🔗 [Probar la app](https://interviewkit.dev/) · [Ver el código](https://github.com/albertsp/interviewkit)
 
