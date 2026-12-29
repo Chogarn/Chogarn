@@ -56,6 +56,17 @@ Entrenador de gimnasio con IA: registrás lo que entrenás y, al cerrar la seman
 
 🔗 [Probar la app](https://spotter-vert.vercel.app) · [Ver la demo (3 min)](https://youtu.be/lNjnzj29kY4) · [Ver el código](https://github.com/Chogarn/Spotter)
 
+### 🌿 Plant Identifier
+App para Android que identifica plantas con una foto y te da una ficha con cuidados, origen y toxicidad. Si una planta se ve mal, otra foto alcanza para un diagnóstico con causa y tratamiento.
+
+- 🤖 Pl@ntNet reconoce la especie y Gemma, un modelo de IA abierto, escribe la ficha.
+- 🐾 La toxicidad no la decide la IA sola: se controla con una lista tomada de ASPCA.
+- 💧 Mapa de las plantas que encontraste y recordatorios de riego.
+- ✅ Más de 150 tests automáticos en el backend.
+- 🛠️ **Tecnologías:** React Native, Expo, TypeScript, NestJS, PostgreSQL y Cloudflare Workers AI.
+
+🔗 [Descargar la app](https://plant-identifier-two-gules.vercel.app) · [Ver el código](https://github.com/Chogarn/PlantIdentifier)
+
 ### 💰 Gestor de gastos
 Proyecto personal de estudio: una aplicación web para registrar gastos e ingresos y ver, mes a mes, en qué se va el dinero. La demo se prueba sin registrarse.
 
